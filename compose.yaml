@@ -1,0 +1,8 @@
+services:
+  our-groceries-mcp:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      OURGROCERIES_EMAIL: ${OURGROCERIES_EMAIL:-}
+      OURGROCERIES_PASSWORD: ${OURGROCERIES_PASSWORD:-}
