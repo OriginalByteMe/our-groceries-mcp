@@ -1,6 +1,6 @@
 # Publishing the companion skill and MCP Registry metadata
 
-> **Status as of 2026-07-27:** this repository contains a future `server.json` manifest only. No PyPI release, Vercel Skills publication, or MCP Registry submission is made by this task.
+> **Status as of 2026-07-27:** the public GitHub repository and installable companion skill are available. `server.json` is prepared and schema-valid, but no PyPI release or official MCP Registry submission has been made.
 
 This project has two distinct distribution surfaces. They must not be conflated.
 
@@ -11,7 +11,7 @@ This project has two distinct distribution surfaces. They must not be conflated.
 
 ## Install the companion skill with Vercel Skills
 
-After `https://github.com/OriginalByteMe/our-groceries-mcp` exists as a **public** GitHub repository, install the skill from the repository:
+Install the companion skill from the public GitHub repository:
 
 ```bash
 npx skills add https://github.com/OriginalByteMe/our-groceries-mcp \
@@ -34,7 +34,7 @@ The Vercel CLI documents GitHub repository URLs as a supported source format and
 
 Complete these prerequisites in order before attempting official MCP Registry publication:
 
-1. **Make the canonical GitHub repository public.** The repository at `https://github.com/OriginalByteMe/our-groceries-mcp` must exist publicly before the GitHub source form above can install the companion skill and before the manifest's repository URL is useful to users.
+1. **Complete — make the canonical GitHub repository public.** The repository is available at `https://github.com/OriginalByteMe/our-groceries-mcp`, so Vercel Skills can install the companion skill and users can inspect the manifest source.
 2. **Add the PyPI ownership marker before releasing.** The README packaged as the PyPI project description must contain this exact, boundary-terminated marker (an HTML comment is supported):
 
    ```markdown
@@ -47,7 +47,7 @@ Complete these prerequisites in order before attempting official MCP Registry pu
 
 ## Validate and publish the MCP Registry metadata
 
-The commands below are intentionally documented for a later release operator. **Do not run them as part of this task.**
+The manifest has passed JSON Schema validation. The official publisher commands below remain for the release operator after the PyPI prerequisite is complete.
 
 1. Install the official publisher CLI (the official CLI reference documents this Homebrew method), then inspect its help:
 
